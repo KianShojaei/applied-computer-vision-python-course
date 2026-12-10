@@ -178,4 +178,4 @@ If you use this material in teaching or research, please cite it using the [CITA
 
 ## About the author
 
-**Kian Shojaei**: AI researcher and computer vision engineer, computer engineering student at Shahid Bahonar University of Kerman. [GitHub](https://github.com/KianShojaei)
+**Kian Shojaei**: AI researcher and computer vision engineer.
