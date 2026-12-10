@@ -7,7 +7,7 @@ A hands-on, project-based computer vision course: from the first pixel to detect
 ![Python](https://img.shields.io/badge/Python-3.12%2B-blue)
 ![Course language](https://img.shields.io/badge/course%20language-Persian%20(Farsi)-green)
 ![Format](https://img.shields.io/badge/format-Jupyter%20notebooks-orange)
-![Status](https://img.shields.io/badge/status-chapters%200--4%20available-lightgrey)
+![Status](https://img.shields.io/badge/status-Completed-green)
 
 </div>
 
@@ -43,10 +43,10 @@ A document scanner, a motion-triggered guard camera, hand-gesture control (finge
 | 2 | Video and real-time vision | Guard camera (motion-triggered recording) | Available |
 | 3 | Face, hands and body with MediaPipe | Gesture control | Available |
 | 4 | Deep learning for images | Custom image classifier | Available |
-| 5 | Object detection with YOLO | PPE detection | Coming soon |
-| 6 | Tracking and counting in video | Vehicle and pedestrian counting | Coming soon |
-| 7 | Segmentation and foundation models | Text-prompt segmentation and image search | Coming soon |
-| 8 | From model to product | Smart parking system (final project) | Coming soon |
+| 5 | Object detection with YOLO | PPE detection | Available |
+| 6 | Tracking and counting in video | Vehicle and pedestrian counting | Available |
+| 7 | Segmentation and foundation models | Text-prompt segmentation and image search | Available |
+| 8 | From model to product | Smart parking system (final project) | Available |
 
 ## Notebooks
 
