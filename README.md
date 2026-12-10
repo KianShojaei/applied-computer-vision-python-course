@@ -133,7 +133,7 @@ Things to know before you install:
 
 ### Models and data
 
-Models and sample images are **downloaded at run time** from their official sources and are not stored in this repository (`models/`, `images/`, `data/` are in `.gitignore`). If a download is blocked on your network, the notebook prints the exact URL so you can download the file manually and place it in the folder it names.
+All models and data used in this project are included in this repository, with the exception of the SAM model, which is not stored here due to its large size and is downloaded at runtime from its official source. If the download is blocked on your network, the notebook prints the exact URL so you can download the file manually and place it in the folder it specifies.
 
 ## How projects work
 
