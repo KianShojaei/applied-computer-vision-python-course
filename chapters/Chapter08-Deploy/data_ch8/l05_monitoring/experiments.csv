@@ -1,0 +1,4 @@
+run_id,model,imgsz,epochs,mAP50,latency_ms
+exp_01,yolo11n,416,30,0.84,14.2
+exp_02,yolo11n,640,50,0.91,23.5
+exp_03,yolo11s,640,50,0.93,41.0
