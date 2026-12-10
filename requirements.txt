@@ -1,0 +1,43 @@
+# Applied Computer Vision with Python: direct dependencies
+#
+# The pinned versions below come from the author's working environment (pip freeze).
+# Only direct dependencies are listed; pip installs their dependencies automatically.
+#
+# IMPORTANT
+#  - Install only ONE OpenCV package: opencv-python. Do NOT install opencv-python-headless or opencv-contrib-python together with it.
+#    If a library (for example easyocr) pulls opencv-python-headless in, run:
+#        pip uninstall -y opencv-python opencv-python-headless
+#        pip install opencv-python==5.1.0.95
+#  - For an NVIDIA GPU, install PyTorch first with the command from https://pytorch.org/get-started/locally/
+#  - mediapipe and scikit-learn were not in the freeze; they are required for chapters 3 and 4 (versions are left open).
+
+# ---- Core (chapters 0-2) ----
+numpy==2.5.5
+matplotlib==3.11.2
+opencv-python==5.1.0.95
+pillow==13.0.0
+scikit-image==0.26.0
+scipy==1.18.1
+pandas==3.1.2
+ipykernel==7.4.0
+jupyterlab
+
+# ---- Chapter 3: MediaPipe Tasks (face, hands, pose) ----
+mediapipe
+
+# ---- Chapter 4: deep learning ----
+scikit-learn
+torch==2.15.0
+torchvision==0.29.2
+
+# ---- Chapters 5-8 ----
+ultralytics==8.4.230
+onnx==1.23.2
+onnxruntime==1.32.0
+easyocr==1.7.2
+open_clip_torch==4.2.2
+gradio==6.33.0
+fastapi==0.166.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+httpx==0.29.0

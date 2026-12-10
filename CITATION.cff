@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this course material, please cite it as below."
+title: "Applied Computer Vision with Python: course notebooks (in Persian)"
+type: software
+authors:
+  - family-names: "Shojaei"
+    given-names: "Kian"
+repository-code: "https://github.com/KianShojaei/applied-computer-vision-python"
