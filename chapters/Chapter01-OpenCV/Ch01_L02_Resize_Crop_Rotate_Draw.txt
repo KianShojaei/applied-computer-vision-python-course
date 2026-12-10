@@ -1,0 +1,1 @@
+https://help.hasty.ai/docs/mp-wiki/augmentations/interpolation-methods#area-interpolation-explained
